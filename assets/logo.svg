@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="url(#accent)" stroke-width="10" stroke-opacity="0.5"/>
+  <!-- Initial arrow -->
+  <circle cx="82" cy="186" r="11" fill="#38bdf8"/>
+  <line x1="92" y1="186" x2="136" y2="186" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/>
+  <!-- State nodes -->
+  <rect x="142" y="142" width="112" height="88" rx="34" fill="#131b35" stroke="#38bdf8" stroke-width="10"/>
+  <rect x="304" y="142" width="118" height="88" rx="34" fill="#0d2620" stroke="#34d399" stroke-width="10"/>
+  <rect x="220" y="308" width="122" height="84" rx="34" fill="#2c1019" stroke="#fb7185" stroke-width="10"/>
+  <!-- Edges -->
+  <path d="M 254 186 L 298 186" stroke="#94a3b8" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 358 230 Q 360 315 344 330" fill="none" stroke="#fb7185" stroke-width="9" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <path d="M 220 340 Q 175 300 192 232" fill="none" stroke="#fbbf24" stroke-width="9" stroke-linecap="round"/>
+  <text x="198" y="198" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-weight="bold" font-size="34">S0</text>
+  <text x="363" y="198" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-weight="bold" font-size="34">S1</text>
+  <text x="281" y="362" text-anchor="middle" fill="#fecdd3" font-family="monospace" font-weight="bold" font-size="30">ERR</text>
+</svg>
