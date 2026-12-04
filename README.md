@@ -8,10 +8,10 @@ Ambiente desktop multipiattaforma (macOS e Windows) per la modellazione, visuali
 
 - **Editor `.smv` & `.xml` (Monaco):** syntax highlighting dedicato, diagnostica live, jump-to-line bidirezionale tra codice e grafo.
 - **Visualizzatore ESM Planare Interattivo:** layout automatico anti-incrocio, guardie/azioni, uscite di Moore, composizione multi-modulo automatica con frecce di interconnessione, trascinamento libero di card ed estremi degli archi, esportazione SVG/PNG.
-- **Verifica Formale Integrata (`nuXmv 2.2.0`):** controllo sintassi (`check_fsm`), verifica `INVARSPEC` / `LTLSPEC` / `CTLSPEC`, simulazione casuale e **Simulazione Interattiva Guidata**, **Trace Highlighter** passo-passo e **Diagramma Lasso** per controesempi di liveness.
+- **Verifica Formale Integrata (`nuXmv 2.1.0`):** motore di compilazione, verifica (`check_fsm`, `INVARSPEC` / `LTLSPEC` / `CTLSPEC`) e simulazione completamente integrato nel pacchetto per macOS (Universal `arm64` + `x64`) e Windows (`x64`), pronto all'uso senza alcuna configurazione esterna. Include **Simulazione Interattiva Guidata**, **Trace Highlighter** passo-passo e **Diagramma Lasso** per controesempi di liveness.
 - **Büchi Automaton Studio:** creazione/gestione DBA, NBA e GBA (`FAIRNESS`/`JUSTICE`), traduttore automatico **LTL → Büchi (`LTL2BA`)**, **Prodotto Sincrono $M \times \mathcal{B}$**, test di vuotezza tramite SCC con testimone lasso e verifica di parole $\omega$-periodiche.
 - **Fairness & Contratti:** attivazione/disattivazione rapida delle clausole `FAIRNESS` / `JUSTICE` (weak) e `COMPASSION` (strong) direttamente dalla console.
-- **Timed & Asynchronous Automata (UPPAAL `.xml`):** visualizzazione di clock, invarianti di location, location `Urgent (U)` / `Committed (C)`, canali di sincronizzazione (`ch! / ch?`), **Simulatore di Interleaving Asincrono**, **Clock Zones 2D (DBM)** e supporto opzionale a `verifyta`.
+- **Timed & Asynchronous Automata (UPPAAL `.xml`):** visualizzazione di clock, invarianti di location, location `Urgent (U)` / `Committed (C)`, canali di sincronizzazione (`ch! / ch?`), **Simulatore di Interleaving Asincrono**, **Clock Zones 2D (DBM)** e verificatore simbolico TCTL integrato (nessuna installazione esterna di UPPAAL richiesta).
 - **Aggiornamenti Automatici da GitHub:** rilevamento automatico di nuove release con notifica pop-up e installazione/riavvio automatici.
 
 ---
