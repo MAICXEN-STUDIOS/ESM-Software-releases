@@ -1,6 +1,6 @@
-# nuXmv Studio
+# nuXmv Studio — MAICXEN EDGE
 
-Ambiente desktop multipiattaforma (macOS e Windows) per la modellazione, visualizzazione live e verifica formale di **Extended State Machines (ESM)**, **Büchi Automata** e **Timed / Asynchronous Automata (UPPAAL)**.
+Ambiente desktop multipiattaforma (macOS e Windows) per la modellazione, visualizzazione live e verifica formale di **Extended State Machines (ESM)**, **Büchi Automata** e **Timed / Asynchronous Automata (UPPAAL)**, sviluppato da **MAICXEN EDGE** ([edge.maicxen.it](https://edge.maicxen.it) · `edge@maicxen.it`).
 
 ---
 
@@ -49,3 +49,7 @@ npm run typecheck
 npm test
 npm run dev
 ```
+
+---
+
+© 2026 **MAICXEN EDGE** — MAICXEN Studios · [edge.maicxen.it](https://edge.maicxen.it) · `edge@maicxen.it`
