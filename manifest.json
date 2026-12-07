@@ -3,11 +3,11 @@
   "name": "nuXmv Studio",
   "division": "MAICXEN EDGE",
   "category": "Cyber-Physical Systems & Formal Verification",
-  "version": "1.2.4",
-  "latest_tag": "v1.2.4",
-  "latest_title": "nuXmv Studio v1.2.4",
+  "version": "1.2.5",
+  "latest_tag": "v1.2.5",
+  "latest_title": "nuXmv Studio v1.2.5",
   "build_number": 0,
-  "commit": "a6d20a4",
+  "commit": "c774f9b",
   "description": "nuXmv Studio by MAICXEN EDGE — Cross-platform IDE & Live Extended State Machine (ESM) Visualizer",
   "license": "MIT",
   "website": "https://edge.maicxen.it",
@@ -15,5 +15,5 @@
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ESM-Software-releases/main/assets/logo.svg",
   "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ESM-Software-releases/main/install-mac.sh",
   "releases_repo": "MAICXEN-STUDIOS/ESM-Software-releases",
-  "updated_at": "2026-12-07T13:48:01.806Z"
+  "updated_at": "2026-12-07T17:07:55.265Z"
 }
