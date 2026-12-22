@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO="MAICXEN-STUDIOS/ESM-Software-releases"
+REPO="MAICXEN-STUDIOS/Model-Studio-releases"
 APP_NAME="Model Studio.app"
 DEST_APP="/Applications/${APP_NAME}"
 

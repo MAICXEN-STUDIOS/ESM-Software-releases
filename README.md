@@ -22,12 +22,12 @@ Ambiente desktop multipiattaforma (macOS e Windows) per la modellazione, visuali
 
 #### Metodo consigliato (1 comando da Terminale, senza avviso Gatekeeper)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/MAICXEN-STUDIOS/ESM-Software-releases/main/install-mac.sh | bash
+curl -fsSL https://raw.githubusercontent.com/MAICXEN-STUDIOS/Model-Studio-releases/main/install-mac.sh | bash
 ```
 Lo script rileva automaticamente l'architettura (`arm64` o `x64`), scarica l'ultima release da GitHub, installa `Model Studio.app` in `/Applications` e rimuove eventuali attributi di quarantena. Gli aggiornamenti successivi vengono rilevati e installati automaticamente dall'app (senza alcun token).
 
 #### Installazione manuale da `.dmg`
-1. Scarica il file `.dmg` per la tua architettura (`mac-arm64.dmg` su Apple Silicon, `mac-x64.dmg` su Intel) dalla pagina [**Releases**](https://github.com/MAICXEN-STUDIOS/ESM-Software-releases/releases/latest).
+1. Scarica il file `.dmg` per la tua architettura (`mac-arm64.dmg` su Apple Silicon, `mac-x64.dmg` su Intel) dalla pagina [**Releases**](https://github.com/MAICXEN-STUDIOS/Model-Studio-releases/releases/latest).
 2. Apri il `.dmg` e trascina **Model Studio.app** nella cartella **Applicazioni**.
 3. Poiché la build usa firma ad-hoc (senza notarizzazione Apple a pagamento), alla **sola prima apertura** dopo il download da browser esegui nel Terminale:
    ```bash
@@ -35,7 +35,7 @@ Lo script rileva automaticamente l'architettura (`arm64` o `x64`), scarica l'ult
    ```
 
 ### Windows (x64)
-1. Scarica `Model Studio-*-win-x64-setup.exe` dalla pagina [**Releases**](https://github.com/MAICXEN-STUDIOS/ESM-Software-releases/releases/latest).
+1. Scarica `Model Studio-*-win-x64-setup.exe` dalla pagina [**Releases**](https://github.com/MAICXEN-STUDIOS/Model-Studio-releases/releases/latest).
 2. Avvia l'installer (se compare Windows SmartScreen, seleziona *Ulteriori informazioni → Esegui comunque*).
 
 ---

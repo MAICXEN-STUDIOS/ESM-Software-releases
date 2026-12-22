@@ -8,12 +8,12 @@
   "latest_title": "Model Studio v1.3.2",
   "build_number": 0,
   "commit": "56d5e9a",
-  "description": "Model Studio by MAICXEN EDGE — Cross-platform IDE for Formal Verification (nuXmv ESM, Büchi & UPPAAL Timed Automata)",
+  "description": "Model Studio by MAICXEN EDGE \u2014 Cross-platform IDE for Formal Verification (nuXmv ESM, B\u00fcchi & UPPAAL Timed Automata)",
   "license": "MIT",
   "website": "https://edge.maicxen.it",
   "email": "edge@maicxen.it",
-  "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ESM-Software-releases/main/assets/logo.svg",
-  "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ESM-Software-releases/main/install-mac.sh",
-  "releases_repo": "MAICXEN-STUDIOS/ESM-Software-releases",
+  "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Model-Studio-releases/main/assets/logo.svg",
+  "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Model-Studio-releases/main/install-mac.sh",
+  "releases_repo": "MAICXEN-STUDIOS/Model-Studio-releases",
   "updated_at": "2026-12-22T13:36:05.404Z"
 }
