@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPO="MAICXEN-STUDIOS/ESM-Software-releases"
-APP_NAME="nuXmv Studio.app"
+APP_NAME="Model Studio.app"
 DEST_APP="/Applications/${APP_NAME}"
 
 # Resolve GITHUB_TOKEN (env var or GitHub CLI `gh auth token` if authenticated)
@@ -66,8 +66,8 @@ if [[ -z "${ASSET_API_URL}" && -z "${BROWSER_URL}" ]]; then
   exit 1
 fi
 
-TMP_DIR="$(mktemp -d /tmp/nuxmv-studio-install.XXXXXX)"
-DMG_PATH="${TMP_DIR}/nuxmv-studio.dmg"
+TMP_DIR="$(mktemp -d /tmp/model-studio-install.XXXXXX)"
+DMG_PATH="${TMP_DIR}/model-studio.dmg"
 MOUNT_DIR="${TMP_DIR}/mnt"
 
 cleanup() {
@@ -76,7 +76,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-echo "==> Download nuXmv Studio (${TAG_NAME})..."
+echo "==> Download Model Studio (${TAG_NAME})..."
 if [[ -n "${TOKEN}" && -n "${ASSET_API_URL}" ]]; then
   curl -fL --progress-bar \
     -H "Authorization: Bearer ${TOKEN}" \

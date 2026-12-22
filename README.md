@@ -1,4 +1,4 @@
-# nuXmv Studio — MAICXEN EDGE
+# Model Studio — MAICXEN EDGE
 
 Ambiente desktop multipiattaforma (macOS e Windows) per la modellazione, visualizzazione live e verifica formale di **Extended State Machines (ESM)**, **Büchi Automata** e **Timed / Asynchronous Automata (UPPAAL)**, sviluppato da **MAICXEN EDGE** ([edge.maicxen.it](https://edge.maicxen.it) · `edge@maicxen.it`).
 
@@ -24,18 +24,18 @@ Ambiente desktop multipiattaforma (macOS e Windows) per la modellazione, visuali
 ```bash
 curl -fsSL https://raw.githubusercontent.com/MAICXEN-STUDIOS/ESM-Software-releases/main/install-mac.sh | bash
 ```
-Lo script rileva automaticamente l'architettura (`arm64` o `x64`), scarica l'ultima release da GitHub, installa `nuXmv Studio.app` in `/Applications` e rimuove eventuali attributi di quarantena. Gli aggiornamenti successivi vengono rilevati e installati automaticamente dall'app (senza alcun token).
+Lo script rileva automaticamente l'architettura (`arm64` o `x64`), scarica l'ultima release da GitHub, installa `Model Studio.app` in `/Applications` e rimuove eventuali attributi di quarantena. Gli aggiornamenti successivi vengono rilevati e installati automaticamente dall'app (senza alcun token).
 
 #### Installazione manuale da `.dmg`
 1. Scarica il file `.dmg` per la tua architettura (`mac-arm64.dmg` su Apple Silicon, `mac-x64.dmg` su Intel) dalla pagina [**Releases**](https://github.com/MAICXEN-STUDIOS/ESM-Software-releases/releases/latest).
-2. Apri il `.dmg` e trascina **nuXmv Studio.app** nella cartella **Applicazioni**.
+2. Apri il `.dmg` e trascina **Model Studio.app** nella cartella **Applicazioni**.
 3. Poiché la build usa firma ad-hoc (senza notarizzazione Apple a pagamento), alla **sola prima apertura** dopo il download da browser esegui nel Terminale:
    ```bash
-   xattr -cr "/Applications/nuXmv Studio.app"
+   xattr -cr "/Applications/Model Studio.app"
    ```
 
 ### Windows (x64)
-1. Scarica `nuXmv Studio-*-win-x64-setup.exe` dalla pagina [**Releases**](https://github.com/MAICXEN-STUDIOS/ESM-Software-releases/releases/latest).
+1. Scarica `Model Studio-*-win-x64-setup.exe` dalla pagina [**Releases**](https://github.com/MAICXEN-STUDIOS/ESM-Software-releases/releases/latest).
 2. Avvia l'installer (se compare Windows SmartScreen, seleziona *Ulteriori informazioni → Esegui comunque*).
 
 ---
@@ -43,7 +43,7 @@ Lo script rileva automaticamente l'architettura (`arm64` o `x64`), scarica l'ult
 ## Sviluppo locale
 
 ```bash
-cd nuxmv-studio
+cd model-studio
 npm ci
 npm run typecheck
 npm test
